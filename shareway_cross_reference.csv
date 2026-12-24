@@ -3343,7 +3343,7 @@ P65-101-1HQ9,SRJ0075AHNL,UDE Cross-Reference,RJ45 Connectors
 P65-P0P-3AK9,SRJG0803A34NL,UDE Cross-Reference,RJ45 Connectors
 P65-P0Z-18K7,SRJ0011CNL,UDE Cross-Reference,RJ45 Connectors
 P72-PG9-11K9,SRJ17214A36NL,UDE Cross-Reference,RJ45 Connectors
-PA0032NL,SA0032NL,Planar Transformer,Transformers
+PA0032NL,SPLN032,Planar Transformer,Transformers
 PA0368,SAP0368NL,Pulse Cross-Reference,Power Inductors
 PA0390,SAP0390NL,Pulse Cross-Reference,Power Inductors
 PA0512,SAP0512NL,Pulse Cross-Reference,Power Inductors
@@ -4450,9 +4450,6 @@ XF0013Q11B,ST40078ANL,XFMRS Cross-Reference,
 XF0013Q11D,ST40077ANL,XFMRS Cross-Reference,
 XF0013Q22,ST40013ANL,XFMRS Cross-Reference,
 XF0013Q23,ST81262ANL,XFMRS Cross-Reference,
-XF0013Q2B,ST40014ANL,XFMRS Cross-Reference,LAN Transformers
-XF0013Q2B,ST40014ANL,XFMRS Cross-Reference,
-XF0013Q2B,ST40014ANLE,XFMRS Cross-Reference,Transformers
 XF0013Q2C,ST40017ANL,XFMRS Cross-Reference,
 XF0013Q35,ST40021ANL,XFMRS Cross-Reference,
 XF0013Q36A,ST40023ANLE,XFMRS Cross-Reference,
