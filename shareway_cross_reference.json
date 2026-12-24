@@ -20065,7 +20065,7 @@
   },
   {
     "alt_pn": "PA0032NL",
-    "shareway_pn": "SA0032NL",
+    "shareway_pn": "SPLN032",
     "description": "Planar Transformer",
     "category": "Transformers"
   },
@@ -26704,24 +26704,6 @@
     "shareway_pn": "ST81262ANL",
     "description": "XFMRS Cross-Reference",
     "category": ""
-  },
-  {
-    "alt_pn": "XF0013Q2B",
-    "shareway_pn": "ST40014ANL",
-    "description": "XFMRS Cross-Reference",
-    "category": "LAN Transformers"
-  },
-  {
-    "alt_pn": "XF0013Q2B",
-    "shareway_pn": "ST40014ANL",
-    "description": "XFMRS Cross-Reference",
-    "category": ""
-  },
-  {
-    "alt_pn": "XF0013Q2B",
-    "shareway_pn": "ST40014ANLE",
-    "description": "XFMRS Cross-Reference",
-    "category": "Transformers"
   },
   {
     "alt_pn": "XF0013Q2C",
